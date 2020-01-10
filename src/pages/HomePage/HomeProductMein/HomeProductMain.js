@@ -15,9 +15,6 @@ const HomeProductMain = ({ props }) => {
     const getProduct = await PostServer.HomePage();
     setGetProduct(getProduct);
   }
-  const homeProduct = getProduct.map((test) =>
-    test.categories.indexOf("Home Page")
-  );
 
   return (
     <div className="container bacground_home_product_main">
