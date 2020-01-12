@@ -25,25 +25,26 @@ const TestinoiaksHome = () => {
     const getTestinoiaksHome = await PostServer.TestinoiaksHome();
     setGetTestinoiaksHome(getTestinoiaksHome);
   }
-
   return (
     <div className="TestinoiaksHomeContainer">
       <div className="TestinoiaksHomeImeage">
-        <h3>TESTIMONIALS</h3>
-        {getTestinoiaksHome.length > 0 && (
-          <div
-            role="region"
-            aria-label="Testimonials"
-            tabIndex={0}
-            onKeyDown={handleKeyDown}
-          >
-            <Slider ref={carousel} dots arrows={true} infinite={false} adaptiveHeight>
-              {getTestinoiaksHome.map((reviews) => (
-                <TestinoiaksItem key={reviews.name} reviews={reviews} />
-              ))}
-            </Slider>
-          </div>
-        )}
+        <h3 className="TestinoiaksHomeH3">TESTIMONIALS</h3>
+        <div className="caruselHeigth">
+          {getTestinoiaksHome.length > 0 && (
+            <div
+              role="region"
+              aria-label="Testimonials"
+              tabIndex={0}
+              onKeyDown={handleKeyDown}
+            >
+              <Slider ref={carousel} dots arrows={false} infinite={false} adaptiveHeight>
+                {getTestinoiaksHome.map((reviews) => (
+                  <TestinoiaksItem key={reviews.name} reviews={reviews} />
+                ))}
+              </Slider>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );
