@@ -18,8 +18,8 @@ const Instagrame = () => {
     setGetInstagram(getInstagrame);
   }
 
-  const visible = 3;
-  const padding = "0 50px";
+  const visible = 4;
+  const padding = "0 70px 0 50px";
 
   const carousel = React.useRef(null);
 
@@ -44,7 +44,7 @@ const Instagrame = () => {
             ref={carousel}
             arrows={false}
             autoplay
-            autoplaySpeed={2000}
+            autoplaySpeed={3000}
             infinite={getInstagrame.length > visible}
             slidesToShow={Math.min(getInstagrame.length, visible)}
           >
