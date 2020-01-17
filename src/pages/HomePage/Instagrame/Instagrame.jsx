@@ -18,8 +18,15 @@ const Instagrame = () => {
     setGetInstagram(getInstagrame);
   }
 
-  const visible = 4;
-  const padding = "0 70px 0 50px";
+  const [width, setWidth] = useState(0);
+  useEffect(() => {
+    const resize = () => setWidth(window.innerWidth);
+    resize();
+    window.addEventListener("resize", resize);
+    return () => window.removeEventListener("resize", resize);
+  }, []);
+  const visible = 1 + [730, 1025, 1571, 2025, 3020].filter(limit => width > limit).length;
+  const padding = width < 760 ? 0 : "0 70px";
 
   const carousel = React.useRef(null);
 
