@@ -1,4 +1,4 @@
-import React, { Component } from "react";
+import React, {Component} from "react";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -22,14 +22,14 @@ export default class SimpleSlider extends Component {
       pauseOnHover: false,
     };
     return (
-      <div>
-        <Slider {...settings}>
-          <img className="SwaipSlider" src={slider1} alt="slider1"></img>
-          <img className="SwaipSlider" src={slider2} alt="slider2"></img>
-          <img className="SwaipSlider" src={slider3} alt="slider3"></img>
-        </Slider>
-        <SliderTitel />
-      </div>
+        <div className="SwipeSliderHeader">
+            <Slider {...settings}>
+                <img className="SwaipSlider" src={slider1} alt="slider1"/>
+                <img className="SwaipSlider" src={slider2} alt="slider2"/>
+                <img className="SwaipSlider" src={slider3} alt="slider3"/>
+            </Slider>
+            <SliderTitel/>
+        </div>
     );
   }
 }
