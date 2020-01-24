@@ -1,9 +1,9 @@
-import React, { useState } from "react";
+import React from "react";
 import "./TestinoiaksItem.css";
-import test from "../../img/baner/slide-3.jpeg";
-import { MdStarBorder } from "react-icons/md";
+import {MdStarBorder} from "react-icons/md";
 
 const TestinoiaksItem = ({ reviews }) => {
+    console.log(reviews)
   return (
     <div className="TestinoiaksItemContiner">
       <div className="TestinoiaksItemText">{reviews.text}</div>
