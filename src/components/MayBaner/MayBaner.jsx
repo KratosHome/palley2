@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import "./MayBaner.css";
 import dataSlider from "./dataSlider";
 import Btnbaner from "./BTNBaner/BTNBaner";
@@ -25,6 +25,10 @@ const MayBaner = () => {
   const moveDot = (index) => {
     setSlideInsex(index);
   };
+  
+
+
+  
   return (
     <>
       <div className="container-slider">
