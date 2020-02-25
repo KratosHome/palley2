@@ -26,10 +26,10 @@ const TestinoiaksHome = () => {
     setGetTestinoiaksHome(getTestinoiaksHome);
   }
   return (
-    <div className="TestinoiaksHomeContainer">
+    <div className="TestinoiaksHomeContainer wow bounceInUp">
       <div className="TestinoiaksHomeImeage">
         <h3 className="TestinoiaksHomeH3">TESTIMONIALS</h3>
-        <div className="caruselHeigth">
+        <div className="caruselHeigth wow bounceInLeft">
           {getTestinoiaksHome.length > 0 && (
             <div
               role="region"

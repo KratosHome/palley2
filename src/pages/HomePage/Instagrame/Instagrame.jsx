@@ -36,8 +36,9 @@ const Instagrame = () => {
     if (event.key === "ArrowRight") carousel.current.slickNext();
   }
 
+
   return (
-    <div className="InstagramePage">
+    <div className="InstagramePage wow bounceInDown">
       <h3>#INSTAGRAM</h3>
       {getInstagrame.length > 0 && (
         <div

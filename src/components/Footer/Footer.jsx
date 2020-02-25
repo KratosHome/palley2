@@ -4,11 +4,19 @@ import "./Footer.css";
 import logo from "../../img/icons/logo.png";
 import visa from "../../img/icons/pay_copyright.png";
 import { Link } from "react-router-dom";
+import "animate.css";
+import WOW from "wow.js";
 
 const Footer = () => {
+  React.useEffect(() => {
+    const wow = new WOW();
+    wow.init();
+    return () => wow.stop();
+  }, []);
+
   return (
-    <footer>
-      <div className="col-sx-12 col-sm-12 col-md-12 col-ld-12">
+    <footer className="wow bounceInUp">
+      <div className="col-sx-12 col-sm-12 col-md-12 col-ld-12 ">
         <div className="footerContainer">
           <div className="footerBlok1">
             <img className="logo" src={logo} alt="Palley" />

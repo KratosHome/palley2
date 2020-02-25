@@ -11,6 +11,7 @@ import PersonalAreaModal from "../modal/PersonalArea/PersonalAreaModal";
 import CartHeader from "../CartHeader/CartHeader";
 
 const Header = () => {
+
   return (
     <>
       <header>

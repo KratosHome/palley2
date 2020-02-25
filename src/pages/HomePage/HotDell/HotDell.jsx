@@ -16,11 +16,12 @@ const HotDell = () => {
     setGetProduct(getProduct);
   }
 
-  
+
+
   return (
-    <div className="container bacground_home_product_main">
+    <div className="container bacground_home_product_main ">
       <div className="col-sx-12 col-sm-12 col-md-12 col-ld-12">
-        <div className="home_product_container">
+        <div className="home_product_container wow bounceInUp">
           <h2>HOT DEAL</h2>
           <div>Don't Miss Today's Featured Deals</div>
           {getProduct.length ? (
