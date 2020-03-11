@@ -42,6 +42,7 @@ const Footer = () => {
                 className="tvitera"
                 href="https://www.instagram.com/"
                 target="_blank"
+                rel="details"
               >
                 <FaTwitter className="colerSocialNet" />
               </a>
@@ -49,6 +50,7 @@ const Footer = () => {
                 className="tvitera"
                 href="https://www.instagram.com/"
                 target="_blank"
+                rel="details"
               >
                 <FaInstagram className="colerSocialNet" />
               </a>
@@ -56,6 +58,7 @@ const Footer = () => {
                 className="tvitera"
                 href="https://www.instagram.com/"
                 target="_blank"
+                rel="details"
               >
                 <FaBitcoin className="colerSocialNet" />
               </a>
@@ -63,6 +66,7 @@ const Footer = () => {
                 className="tvitera"
                 href="https://www.instagram.com/"
                 target="_blank"
+                rel="details"
               >
                 <FaApplePay className="colerSocialNet" />
               </a>
@@ -98,7 +102,7 @@ const Footer = () => {
       <div className="footerBlok5">
         <div>
           © Copyright 2021 | PalleyStore By
-          <a className="tvitera" href="http://shopilaunch.com/" target="_blank">
+          <a className="tvitera" href="http://shopilaunch.com/" target="_blank" rel="details">
             {" "}
             ShopiLaunch.
           </a>{" "}

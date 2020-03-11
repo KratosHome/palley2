@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import { FaCaretSquareDown, FaCaretSquareUp } from "react-icons/fa";
 import "./ProductCount.css";
 
