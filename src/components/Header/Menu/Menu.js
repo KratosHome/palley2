@@ -9,7 +9,7 @@ const Menu=() => {
         <>
             <div className="menu_mob_close_name" onClick={() => setMenuActiv(!menuActive)}>
                 <span></span>
-                <span></span>
+                <span></span> 
                 <span></span>
             </div>
             <div className="col-sx-5 col-sm-5 col-md-5 col-ld-5">
